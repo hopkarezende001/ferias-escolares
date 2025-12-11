@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <link rel="icon" href="imagens/estrela.png">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Contato</title>
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+    <header>
+        <div class="logo-title">
+            <img src="imagens/estrela.png" alt="icone" class="favicon-header">
+            <h1>Contato</h1>
+        </div>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="destinos.html">Destinos</a>
+            <a href="personalidades.html">Personalidades</a>
+            <a href="organizacao.html">Organização</a>
+            <a href="videos.html">Vídeos</a>
+            <a href="contato.html">Contato</a>
+        </nav>
+    </header>
+    <main>
+        <h2>Fale conosco</h2>
+        <form action="processa.html" method="post">
+            <label>Nome:<br>
+            <input type="text" name="nome" required maxlength="100">
+            </label><br><br>
+
+            <label>E-mail:<br>
+            <input type="email" name="email" required maxlength="100">
+            </label><br><br>
+
+            <label>Assunto:<br>
+            <input type="text" name="assunto" required maxlength="80">
+            </label><br><br>
+
+            <label>Mensagem:<br>
+            <textarea name="mensagem" required maxlength="500"></textarea>
+            </label><br><br>
+
+            <button type="submit">Enviar</button>
+            <button type="reset">Limpar</button>
+        </form>
+    </main>
+    <footer>
+        <p>© 2025 - Projeto Férias Escolares</p>
+    </footer>
+</body>
+</html>
